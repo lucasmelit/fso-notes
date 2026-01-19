@@ -1,0 +1,23 @@
+POST http://localhost:3001/api/notes
+Content-Type: application/json
+
+{
+  "content": "do not forget to set the correct content type!",
+  "important": true
+}
+
+###
+POST http://localhost:3001/api/notes
+Content-Type: application/json
+
+{
+  "content": "do not forget to set the correct content type!"
+}
+
+
+###
+POST http://localhost:3001/api/notes
+Content-Type: application/json
+
+{
+}
